@@ -1,0 +1,1404 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.0f1 (88b47c5e7076) revision 8959100'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LEE KAH HIN" at "2026-06-28T07:15:29.6071133Z"
+OS: 'Windows 11  (10.0.26200) CoreSingleLanguage' Language: 'en' Physical Memory: 32379 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-28T07:15:29Z
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-LEE KAH HIN"
+[Licensing::IpcConnector] LicenseClient-LEE KAH HIN channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-LEE KAH HIN-6000.5.0 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 30396)
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Unity.exe
+-projectpath
+C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-LEE KAH HIN
+-hubSessionId
+82b68bd0-02e1-4103-aca1-73bb6e47fff2
+-accessToken
+6mv8p91er365fON4KysgyDX9ePDOsv151QiLTHswELM011f
+Successfully changed project path to: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game
+C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [13404]  Target information:
+
+Player connection [13404]  * "[IP] 10.24.177.58 [Port] 55504 [Flags] 2 [Guid] 358784533 [EditorId] 358784533 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-JOG6TT80) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [13404] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [13404] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-29348" after 0.3 seconds.
+[Licensing::Module] Licensing is not yet initialized.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LEE KAH HIN-6000.5.0" at "2026-06-28T07:15:33.4366944Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 30396, path: "C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              f72097de7d8b495f9b1d98ebcc25b350
+  Correlation Id:          1c36ce89cf2b925ccc3aec810164543f
+  External correlation Id: 6245395978492066708
+  Machine Id:              niesejnixxMxu9pbyuwef+/tqR4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-LEE KAH HIN-6000.5.0" (connect: 2.91s, validation: 0.17s, handshake: 0.02s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-LEE KAH HIN-6000.5.0-notifications" at "2026-06-28T07:15:33.6270869Z"
+[Licensing::Module] Connected to LicensingClient (PId: 30396, launch time: 0.03, total connection time: 3.10s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 6mv8p91er3...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 18966711961714-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 4.05s
+[Licensing::Module] Licensing is initialized (took 2.58s).
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Artifact Garbage Collection - Removed 1 unused hashed content files
+Initialize engine version: 6000.5.0f1 (88b47c5e7076)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4050 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.15.9174
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 5920 MB
+[D3D12 Device Filter] Processor Count: 10
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4050 Laptop GPU (ID=0x28e1)
+    Vendor:          NVIDIA
+    VRAM:            5920 MB
+    App VRAM Budget: 5152 MB
+    Driver:          32.0.15.9174
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56348
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.488910 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.543 seconds
+Domain Reload Profiling: 4677ms
+	BeginReloadAssembly (447ms)
+		CreateAndSetChildDomain (10ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (310ms)
+	initialDomainReloadingComplete (824ms)
+	LoadAllAssembliesAndSetupDomain (2543ms)
+		LoadAssemblies (439ms)
+		AnalyzeDomain (2444ms)
+			TypeCache.Refresh (2442ms)
+				TypeCache.ScanAssembly (1917ms)
+	FinalizeReload (546ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (106ms)
+			ProcessInitializeOnLoadAttributes (144ms)
+			ProcessInitializeOnLoadMethodAttributes (205ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 60 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.ai.navigation@2.0.13 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.ai.navigation@42d896194035)
+    com.unity.cinemachine@3.1.7 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.cinemachine@f3f96bcb59af)
+    com.unity.collab-proxy@2.12.4 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.collab-proxy@0b1559bcd34e)
+    com.unity.ide.rider@3.0.38 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.27 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.ide.visualstudio@dc1ddd4f09b6)
+    com.unity.inputsystem@1.19.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.inputsystem@21a28c3a6c83)
+    com.unity.timeline@1.8.12 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.timeline@8cd8509afae5)
+    com.unity.visualscripting@1.9.11 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.visualscripting@8bed5ad90189)
+    com.unity.splines@2.8.4 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.splines@9b00833aca09)
+    com.unity.searcher@4.9.4 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.searcher@d45a78918735)
+    com.unity.burst@1.8.29 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.burst@6bb9aca3ef38)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.test-framework.performance@3.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.test-framework.performance@8b56083ec0f0)
+  Built-in packages:
+    com.unity.multiplayer.center@1.0.1 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.multiplayer.center@b860850997d0)
+    com.unity.render-pipelines.universal@17.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.render-pipelines.universal@0c18adc4ff89)
+    com.unity.test-framework@1.7.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.test-framework@f3e6c9a02477)
+    com.unity.ugui@2.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.ugui@4f9b15fd1386)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.ext.nunit@44f7d31723bd)
+    com.unity.render-pipelines.core@17.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.render-pipelines.core@f43b729f1f6e)
+    com.unity.shadergraph@17.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.shadergraph@3fa956880a81)
+    com.unity.render-pipelines.universal-config@17.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.render-pipelines.universal-config@fdda01c80fe3)
+    com.unity.collections@6.5.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.collections@a43cabe808ca)
+    com.unity.mathematics@1.4.0 (location: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\Library\PackageCache\com.unity.mathematics@981956d94fb6)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:80
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 55.5065ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@6bb9aca3ef38\Unity.Burst.CodeGen\Unity.Burst.Cecil.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Mono.Cecil, Version=0.11.5.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 720.5844ms
+ExitCode: 0 Duration: 1s184ms
+[761/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (1.11 seconds), 1 items updated, 969 evaluated
+AssetDatabase: script compilation time: 2.315972s
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+'Packages/com.unity.cinemachine/Editor/Editors/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.cinemachine/Editor/Obsolete/CinemachineVirtualCameraBaseEditor.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 71.62 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  3.967 seconds
+Domain Reload Profiling: 7081ms
+	BeginReloadAssembly (306ms)
+		DisableScriptedObjects (25ms)
+		CreateAndSetChildDomain (153ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (46ms)
+	LoadAllAssembliesAndSetupDomain (2740ms)
+		LoadAssemblies (2468ms)
+		AnalyzeDomain (255ms)
+			TypeCache.Refresh (159ms)
+				TypeCache.ScanAssembly (141ms)
+			BuildScriptInfoCaches (78ms)
+			ResolveRequiredComponents (16ms)
+	FinalizeReload (3968ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (71ms)
+			ProcessInitializeOnLoadAttributes (2765ms)
+			ProcessInitializeOnLoadMethodAttributes (148ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (22ms)
+Starting new worker id: 0 with log in C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=3024bb7c4c5991c47b0fb03f7af3b404): Total: 25.154 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=19488 ms
+		Asset DB Callback time: managed=85 ms, native=48 ms
+		Scripting: domain reloads=1, domain reload time=3161 ms, compile time=2318 ms, other=50 ms
+		Project Asset Count: scripts=1426, non-scripts=2523
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 49.272ms
+	ApplyChangesToAssetFolders: 0.976ms
+	Scan: 324.785ms
+	Collect global state as custom dependencies: 4.984ms
+	CategorizeScriptCompilationAssets: 2620.222ms
+	ProcessAssetsWithTransientArtifactChanges: 83.247ms
+	CategorizeAssets: 46.445ms
+	CompileScripts: 2317.831ms
+	ImportOutOfDateAssets: 4105.773ms (4054.909ms without children)
+		UnloadImportedAssets: 0.581ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.698ms
+		ImportSchedulerStart: 49.546ms
+	PostProcessAllAssets: 85.778ms
+		MonoPostProcessAllAssets: 85.728ms
+			SyncVS.PostprocessSyncProject 42.560ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.293ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.776ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.691ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.091ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.670ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.500ms
+			CinemachineSettings.OnPostprocessAllAssets 0.496ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.247ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.231ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.198ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.176ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.171ms
+	UnloadStreamsBegin: 3.319ms
+	PersistCurrentRevisions: 0.146ms
+	GenerateScriptTypeHashes: 2.685ms
+	GenerateScriptTypeSerializationHashes: 5.056ms
+	Untracked: 15505.842ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Scanning for USB devices : 2.339ms
+Initializing Unity extensions:
+Worker ready: AssetImportWorkerHW0 0
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-3D Horror Multiplayer Game
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/New Scene.unity'
+	Deserialize:            110.571 ms
+	Integration:            492.236 ms
+	Integration of assets:  8.104 ms
+	Thread Wait Time:       -0.169 ms
+	Total Operation Time:   610.742 ms
+Unloading 6849 unused Assets / (5.9 MB). Loaded Objects now: 8230.
+Memory consumption went from 444.7 MB to 438.9 MB.
+Total: 12.555000 ms (FindLiveObjects: 0.459800 ms CreateObjectMapping: 1.683500 ms MarkObjects: 6.213700 ms  DeleteObjects: 3.991400 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/LEE KAH HIN/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+[Project] Loading completed in 57.224 seconds
+	Project init time: 				53.815 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		2.859 seconds
+		Asset Database init time: 		0.622 seconds
+		Global illumination init time: 	0.033 seconds
+		Assemblies load time: 			18.968 seconds
+		Unity extensions init time: 	0.032 seconds
+		Asset Database refresh time: 	25.155 seconds
+	Scene opening time: 			3.235 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1782630986817,"processId":29348,"projectLoad":57.224095,"projectInit":53.8152526,"templateInit":0.0,"packageManagerInit":2.8590701,"assetDatabaseInit":0.6219425,"globalIlluminationInit":0.0326449,"assembliesLoad":18.9675145,"unityExtensionsInit":0.032058,"assetDatabaseRefresh":25.1551142,"sceneOpening":3.235451}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1782630986818,"processId":29348,"editorVersion":"6000.5.0f1 (88b47c5e7076)","branch":"6000.5/staging","buildType":"Release","platform":"Windows"}
+Request Asset Garbage Collect because used heap size increased from 439.1 MB to 0.71 GB, exceeding the threshold of 256.0 MB.
+Unloading 57 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 62 unused Assets / (17.1 MB). Loaded Objects now: 9446.
+Memory consumption went from 0.70 GB to 0.68 GB.
+Total: 14.727200 ms (FindLiveObjects: 0.404500 ms CreateObjectMapping: 1.166200 ms MarkObjects: 10.048800 ms  DeleteObjects: 3.106600 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Created GICache directory at C:/Users/LEE KAH HIN/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.025s, timestamps: [59.705 - 59.730]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "6mv8p91e"... (expires: 2026-06-28T09:14:50Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '8708a5a9-4907-455f-b1fe-d5039f574d39'.
+Curl error 28: Failed to connect to config.uca.cloud.unity3d.com port 443 after 21118 ms: Could not connect to server
+[Licensing::Client] Successfully resolved entitlement details
+TrimDiskCacheJob: Current cache size 0mb
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21037 ms: Could not connect to server
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21021 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 35752 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 30867 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21049 ms: Could not connect to server
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=eace9db618b0c534d8ebebc079b2ab19): Total: 0.101 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Couldn't find a readme
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ReadmeEditor:SelectReadme () (at Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs:59)
+ReadmeEditor:SelectReadmeAutomatically () (at Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs:26)
+UnityEditor.EditorApplication:Internal_CallDelayFunctions ()
+
+(Filename: Assets/TutorialInfo/Scripts/Editor/ReadmeEditor.cs Line: 59)
+
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Starting new worker id: 1 with log in C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 7ff5be5841decd945acf94b10fa0ac68 - Path: Assets/Script/Interactions/PickupItem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c3529a923f6167fa7ddc3eaed48e171c') in 0.1402447 seconds
+[Worker0] Imported GUID: 2520ec7fed9a62f4d820e701455011d3 - Path: Assets/Prefabs/Material_Cube.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ab57a461f5673bca6fc1174f34a16061') in 0.1348132 seconds
+[Worker0] Imported GUID: fcf36762fb44b804cb63f91073807d37 - Path: Assets/Script/Managers/MaterialSpawnerManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd6af38272027875c7812bc052682d3de') in 0.0164464 seconds
+Worker ready: AssetImportWorkerHW1 1
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=11e1621bc0754184387a60c6d5a00abb): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d878b59c2fb5286419e975ae9be7eb44): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=da7075315392ed1418036e0ee3946e15): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21035 ms: Could not connect to server
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '4f2be6b35d5940863f91230e49b3def7') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=8ad141f22f5318b73ad62df704cc2572 StaticDependenciesID=67645577fe3769712c85e1884bb61d77 
+Asset Pipeline Refresh (id=d490cf1f1d83da5499c495a4e8412c92): Total: 0.143 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '62e6700d3e6198f0cebcce82866b1da6') in 0.01386 seconds
+Asset Pipeline Refresh (id=baea7fab7c8458343b3f1d32da2b5ff9): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=decd5f29a894206469095f2aabbaf50c): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '929f8c244677f2fd361887738f7e424e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=2b2490bb5787c94e1d9e57a01d9ffec4 StaticDependenciesID=6a5445cf975864fb783f6386103d9392 
+Refreshing native plugins compatible for Editor in 2.11 ms, found 4 plugins.
+Asset Pipeline Refresh (id=1b15da8247e760249a09f1777f903168): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ebba377d07155c9d6857a1a9e7ba4812') in 0.0129774 seconds
+Asset Pipeline Refresh (id=14f72b0bdf8d6034895285e5a0b7e167): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=5b3c858a48f3c3c46a19a0a84bad80cf): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=08acf07d69d65834b8cbec6766988169): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d2dab126df3aa184e8ab7a06e7d902d0): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: 'ceabcb0e4259df98e56fd166901fcb14') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=61dbdabc6eeadfa8315e1297e5fe9d75 StaticDependenciesID=26593f5faf45fd9e66a3d24097b36627 
+Asset Pipeline Refresh (id=456e364b2c9f873469e6731d7ebc00fd): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e841606e9f87c7682c164bb4710a2971') in 0.0155941 seconds
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21108 ms: Could not connect to server
+Asset Pipeline Refresh (id=1096b769aab05d948921455d1649d71c): Total: 0.011 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '4cc8468688c648ca22591865f15e4b45') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=537b488be1df7383890c7800462a098f StaticDependenciesID=43841b063ee148593248be9e8d94c639 
+Asset Pipeline Refresh (id=2b71f3916dffc2242ad4029387eb6c96): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '697e46d32a345e64a58c139efeeffae6') in 0.0145194 seconds
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21144 ms: Could not connect to server
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: 'bd4371f8012d265d4ab9bf7c115ff3bb') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=e61eaa96c52252fc5d764b48a6ac57bc StaticDependenciesID=9b3082d35356e150b83b0b246bcc28e9 
+Asset Pipeline Refresh (id=9a9a627924cf43e40bb5f7b7ff9f3f13): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5cf70c353d74c80d85c093cdfe6ea109') in 0.0136183 seconds
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '5bae202e2219670fe20bec9b6e2826df') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=bbd8ae9119ed2321346497d607a914da StaticDependenciesID=fef4dcd3c5b1c6a0948e321e45b196b6 
+Asset Pipeline Refresh (id=c0f7f21c74fe1e9408d93b3314dd6a2b): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c1d28911eb9bc28721ea656c5fb34aaa') in 0.0114474 seconds
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 22411 ms: Could not connect to server
+Asset Pipeline Refresh (id=26fa115e16d126e43a49b75f17f1df23): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d7b81d4e1415208498cabc2748c6816e): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=2913502c0d478fd4b9438c5043472759): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=bdf1764da5125764fab27228602049c0): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=d47da3b156ae7cd46a8764812fd27a66): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=75ea97247f620e648909362e5951fc56): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=790e8091cc64c27468a854c38489a78a): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=b3bd5239d30d1784bb170152503da445): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=1f95932d8a31fcb43b7a6a3074191b9a): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '8aef2bfa7038844209d0b43513391aa9') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=823459e604207c28450c0aed682c7247 StaticDependenciesID=7993b05de24f96f4ef59797879eb6d2b 
+Refreshing native plugins compatible for Editor in 2.17 ms, found 4 plugins.
+Asset Pipeline Refresh (id=101cfdbd1ab610b4c9db8774d35add54): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1886a267296669c8415606c339a4107d') in 0.0143106 seconds
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '1ba6b06b62f3ba74985d307aea18fe37') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=3265af54641d6fe2aff42f6816f3a103 StaticDependenciesID=9b0150b5a6fcacbaa9736f8c1f144c7c 
+Asset Pipeline Refresh (id=babd1ac42032c9d469344b391adf6ae8): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e1085d2a3fd45d95534c8fc50a052c08') in 0.013406 seconds
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: 'a4e5c818c2dc7d476a8122fb577cf306') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=6ab18807c32993d48236e90c67d511bd StaticDependenciesID=54d3d51f8731aca1f140b5789d861fac 
+Asset Pipeline Refresh (id=6056a168619391b47b6ecff4b4e77ed3): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '98b12eb6de4c0ce0f69da5997d90c448') in 0.0120695 seconds
+Importing 'GUID: 5967a5c84ff503c46b0ab9390b269a72 - Path: Assets/Prefabs/InventoryItemPrefab.prefab' with importer (PrefabImporter)
+Imported 'GUID: 5967a5c84ff503c46b0ab9390b269a72' -> (Import Result ID: 'd7330f0611cb3182b53255bb2d4dc50b') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c9c4d2208aafa6cc8a37decd3b7c0ce7 DependenciesID=3a0205077571e417c9a620c7fcee52ba StaticDependenciesID=fd8ac1e4aa928f08b627c69e52612cdb 
+Asset Pipeline Refresh (id=a8283241bf27624448d26356801dd3f8): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 5967a5c84ff503c46b0ab9390b269a72 - Path: Assets/Prefabs/InventoryItemPrefab.prefab - Importer: PreviewImporter -> (ImportResultId: '4535705eea25839bd5dacfb83c5af02f') in 0.0420199 seconds
+[Worker0] Imported GUID: 5967a5c84ff503c46b0ab9390b269a72 - Path: Assets/Prefabs/InventoryItemPrefab.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a281a538c2b7f4ea9216e204257311a2') in 0.0381587 seconds
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '530982126088e45403a03135ecd294c7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=1f7255c5974704750d5daf711f5d2b6a StaticDependenciesID=100095723a6212585019e910dedd9f32 
+Asset Pipeline Refresh (id=00004624426cb8346bd4781fb8169fac): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '484a367e660d91fb87ce8b330a17a37d') in 0.0128718 seconds
+Curl error 42: Callback aborted
+Importing 'GUID: 4479c512e53b0bf45b7a1646c5815622 - Path: Assets/Prefabs/InventorySlotPrefab.prefab' with importer (PrefabImporter)
+Imported 'GUID: 4479c512e53b0bf45b7a1646c5815622' -> (Import Result ID: 'd8035eb9c3f1086f4c0c54d40f0bbfd3') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=792b1e9814c8ed229bdc0e315ad8dfaa DependenciesID=64dc25f13699ebf842da6030b2f450a6 StaticDependenciesID=f1ca5a865dd0b0d2a3a50d70e691e4d5 
+Asset Pipeline Refresh (id=376a237b6c5ac644aafdd1ebdcceb4d8): Total: 0.083 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 4479c512e53b0bf45b7a1646c5815622 - Path: Assets/Prefabs/InventorySlotPrefab.prefab - Importer: PreviewImporter -> (ImportResultId: '1127e59e19d3d990b6ef212ed0d4a9a0') in 0.0090203 seconds
+[Worker0] Imported GUID: 4479c512e53b0bf45b7a1646c5815622 - Path: Assets/Prefabs/InventorySlotPrefab.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '608779c89093fbd0903c455fc033989d') in 0.0122237 seconds
+Asset Pipeline Refresh (id=3eb5621b96c816245b41ae7dc2103797): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity' with importer (DefaultImporter)
+Imported 'GUID: f4e6c1152ef177f4998f6213f30c8669' -> (Import Result ID: '64df60100c040e44c91e81bb935573e3') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=01a3efcedbd26345e26f945ec566f926 DependenciesID=f70fbcb312ba5af5444c2f1678fc780e StaticDependenciesID=efb7f5c240644a30bdcecc0500c61d10 
+Asset Pipeline Refresh (id=974b49430bb8f874ca3dd1d2f4b984ae): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: f4e6c1152ef177f4998f6213f30c8669 - Path: Assets/Scenes/New Scene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '523ded6b523c0e1b7a9058b593fde73e') in 0.0128104 seconds
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 24459 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=fa2f27c984ee0744c8ad45c3516d2ddd): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=a360d49a1eecfc04f826da7a5de385a9): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0cefb0695bcfc494aaf3284538b1af14): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=512433ebd50fd4d43b58635678421764): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=85b4fb0b8ed92c245ac7d2a9b48dfbf5): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=245ad0e4d8038a944861a12fbb86aa5d): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21050 ms: Could not connect to server
+Asset Pipeline Refresh (id=f05b268139b1e1643b23450b5d3c9b76): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=60ed523036dd2a5448f0373e584ab6c3): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=52dd60b4508bf2a4aa8918538a43b3f3): Total: 0.189 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 1.4525ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 1.3561ms
+ExitCode: 4 Duration: 0s203ms
+[761/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+*** Tundra requires additional run (0.17 seconds), 1 items updated, 969 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+[Worker0] Imported GUID: 200d7fefe47f87346b8cbe4d7b976762 - Path: Assets/Script/Inventory/InventorySlot.cs - Importer: PreviewImporter -> (ImportResultId: 'dd590b12b0921b729b15421761854716') in 0.0077613 seconds
+[Worker0] Imported GUID: 200d7fefe47f87346b8cbe4d7b976762 - Path: Assets/Script/Inventory/InventorySlot.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c8de585331f472f3b78781161a06111b') in 0.012392 seconds
+ExitCode: 0 Duration: 3s458ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 1.1035ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with Library\Bee\artifacts\1900b0aE.dag\Unity.Collections.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEditor.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Managed\UnityEngine\UnityEditor.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Managed\UnityEngine\UnityEngine.CoreModule.dll
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Scripting, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null with C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Managed\UnityEngine\Unity.Scripting.dll
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Resolved Unity.Burst.Cecil.Rocks, Version=0.11.6.0, Culture=neutral, PublicKeyToken=50cebf1cceb9d05e with Library\PackageCache\com.unity.burst@6bb9aca3ef38\Unity.Burst.CodeGen\Unity.Burst.Cecil.Rocks.dll
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 1678.6950ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 13.2560ms
+ExitCode: 0 Duration: 6s584ms
+Finished compiling graph: 973 nodes, 18883 flattened edges (15701 ToBuild, 150 ToUse), maximum node priority 1062
+[535/969    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[759/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[961/969    3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[962/969    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[963/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[964/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[965/969    2s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[966/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[967/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[968/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (6.56 seconds), 10 items updated, 969 evaluated
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.14 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.520 seconds
+Domain Reload Profiling: 3858ms
+	BeginReloadAssembly (910ms)
+		DisableScriptedObjects (190ms)
+		CreateAndSetChildDomain (465ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (13ms)
+	initialDomainReloadingComplete (60ms)
+	LoadAllAssembliesAndSetupDomain (343ms)
+		LoadAssemblies (123ms)
+		AnalyzeDomain (197ms)
+			TypeCache.Refresh (11ms)
+			BuildScriptInfoCaches (177ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2521ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (170ms)
+			ProcessInitializeOnLoadAttributes (486ms)
+			ProcessInitializeOnLoadMethodAttributes (121ms)
+			AfterProcessingInitializeOnLoad (5ms)
+		AwakeInstancesAfterBackupRestoration (1239ms)
+
+Asset Pipeline Refresh (id=6060aa9acc55ed54f956ab4195c83a23): Total: 12.365 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2668 ms
+		Asset DB Callback time: managed=56 ms, native=63 ms
+		Scripting: domain reloads=1, domain reload time=1401 ms, compile time=8175 ms, other=0 ms
+		Project Asset Count: scripts=1426, non-scripts=2525
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.234ms
+	ApplyChangesToAssetFolders: 0.359ms
+	Scan: 8.794ms
+	Collect global state as custom dependencies: 2.984ms
+	ProcessAssetsWithTransientArtifactChanges: 4.579ms
+	CategorizeAssets: 47.105ms
+	CompileScripts: 8174.797ms
+	ImportOutOfDateAssets: 2565.472ms (2533.527ms without children)
+		CollectScriptTypesHashes: 11.614ms
+		ReloadNativeAssets: 4.625ms
+		UnloadImportedAssets: 2.104ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.597ms
+		ImportSchedulerStart: 24.598ms
+	PostProcessAllAssets: 57.766ms
+		XRBuildSystem.XRAssetImported 0.422ms
+		MonoPostProcessAllAssets: 56.936ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.136ms
+			SyncVS.PostprocessSyncProject 7.912ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.161ms
+			AssetChangedListener.OnPostprocessAllAssets 4.906ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.968ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 2.569ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.697ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.545ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.368ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.049ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.961ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.697ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.495ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.440ms
+			AssetEvents.OnPostprocessAllAssets 0.389ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.338ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.320ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.306ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.302ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.291ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.289ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.277ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.269ms
+			CinemachineSettings.OnPostprocessAllAssets 0.267ms
+			PostProcessor.OnPostprocessAllAssets 0.233ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.206ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.186ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.176ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.175ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.150ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.127ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.121ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.092ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.063ms
+	PostAssetChangesProfiler: 61.826ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.264ms
+	PersistCurrentRevisions: 0.148ms
+	GenerateScriptTypeHashes: 13.178ms
+	GenerateScriptTypeSerializationHashes: 20.473ms
+	Untracked: 1423.724ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker1] Imported GUID: 200d7fefe47f87346b8cbe4d7b976762 - Path: Assets/Script/Inventory/InventorySlot.cs - Importer: PreviewImporter -> (ImportResultId: '44b96359eeaa62efe42bcf2913e79d36') in 0.0188728 seconds
+
+[main 2026-06-28T07:50:34.036Z] StorageMainService: creating application shared storage
+[main 2026-06-28T07:50:34.240Z] [shared storage] Creating shared storage database at 'c:\Users\LEE KAH HIN\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-06-28T07:50:34.241Z] [shared storage] Initializing fallback application storage (path: c:\Users\LEE KAH HIN\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-06-28T07:50:34.278Z] [shared storage] Fallback application storage initialized with 122 items
+[main 2026-06-28T07:50:34.282Z] update#setState idle
+(node:37148) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+Curl error 42: Callback aborted
+[main 2026-06-28T07:51:04.319Z] update#setState checking for updates
+[main 2026-06-28T07:51:04.378Z] update#setState idle
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21038 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 0.4106ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 0.7681ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 34.6724ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 12.5118ms
+ExitCode: 0 Duration: 0s646ms
+[759/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[961/969    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[962/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[963/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[964/969    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[965/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[966/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[967/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[968/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (0.62 seconds), 9 items updated, 969 evaluated
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 207703032
+Total cache size after purge 207703032, took 00:00:00.3522751
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.00 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.727 seconds
+Domain Reload Profiling: 3977ms
+	BeginReloadAssembly (812ms)
+		DisableScriptedObjects (205ms)
+		CreateAndSetChildDomain (384ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (63ms)
+	LoadAllAssembliesAndSetupDomain (351ms)
+		LoadAssemblies (119ms)
+		AnalyzeDomain (197ms)
+			TypeCache.Refresh (11ms)
+			BuildScriptInfoCaches (176ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2728ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (213ms)
+			ProcessInitializeOnLoadAttributes (516ms)
+			ProcessInitializeOnLoadMethodAttributes (137ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (1284ms)
+Refreshing native plugins compatible for Editor in 2.23 ms, found 4 plugins.
+
+Asset Pipeline Refresh (id=4c2a60daa5150584d92adc754f0f8bba): Total: 5.190 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2877 ms
+		Asset DB Callback time: managed=65 ms, native=75 ms
+		Scripting: domain reloads=1, domain reload time=1314 ms, compile time=857 ms, other=0 ms
+		Project Asset Count: scripts=1426, non-scripts=2525
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.200ms
+	ApplyChangesToAssetFolders: 0.401ms
+	Scan: 17.280ms
+	Collect global state as custom dependencies: 1.770ms
+	OnSourceAssetsModified: 0.829ms
+	ProcessAssetsWithTransientArtifactChanges: 4.734ms
+	CategorizeAssets: 46.379ms
+	CompileScripts: 857.422ms
+	ImportOutOfDateAssets: 2772.358ms (2740.750ms without children)
+		CollectScriptTypesHashes: 1.435ms
+		ReloadNativeAssets: 1.177ms
+		UnloadImportedAssets: 0.084ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.508ms
+		ImportSchedulerStart: 29.816ms
+	PostProcessAllAssets: 65.537ms
+		XRBuildSystem.XRAssetImported 0.456ms
+		MonoPostProcessAllAssets: 64.674ms
+			SyncVS.PostprocessSyncProject 11.401ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 11.017ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 6.524ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.291ms
+			AssetChangedListener.OnPostprocessAllAssets 4.843ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 2.345ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.524ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.511ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.254ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.021ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.006ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.892ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.811ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.788ms
+			AssetEvents.OnPostprocessAllAssets 0.698ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.581ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.529ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.431ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.321ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.279ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.270ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.260ms
+			PostProcessor.OnPostprocessAllAssets 0.245ms
+			CinemachineSettings.OnPostprocessAllAssets 0.241ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.207ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.179ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.148ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.144ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.134ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.121ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.120ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.109ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.105ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.088ms
+	PostAssetChangesProfiler: 73.784ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.253ms
+	PersistCurrentRevisions: 0.124ms
+	GenerateScriptTypeHashes: 2.832ms
+	GenerateScriptTypeSerializationHashes: 5.048ms
+	Untracked: 1342.511ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=be88a261936322d4aa8dfd74e61a84d5): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker1] Imported GUID: 200d7fefe47f87346b8cbe4d7b976762 - Path: Assets/Script/Inventory/InventorySlot.cs - Importer: PreviewImporter -> (ImportResultId: 'fbe14b717b08afbd7c39ed36dde5cfa6') in 0.0139083 seconds
+[Worker0] Imported GUID: 200d7fefe47f87346b8cbe4d7b976762 - Path: Assets/Script/Inventory/InventorySlot.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5e5c6a877c5bcd5e94f42f2c5aa29e8') in 0.0650851 seconds
+Asset Pipeline Refresh (id=62683646a2963fb49a29df8434295d2c): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Curl error 42: Callback aborted
+Asset Pipeline Refresh (id=56aa4d22cef174041ad99f8711467527): Total: 0.003 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Refreshing native plugins compatible for Editor in 2.24 ms, found 4 plugins.
+Asset Pipeline Refresh (id=9c8fff5f989ea5e43b4c94359cac6d8e): Total: 0.262 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 0.1645ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 1.3291ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\netcorerun\netcorerun.exe "C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+ExitCode: 4 Duration: 0s184ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[761/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.16 seconds), 1 items updated, 760 evaluated
+[Worker0] Imported GUID: a3e4c944d25f5d941b3eb419402b1673 - Path: Assets/Script/Inventory/InventoryUI.cs - Importer: PreviewImporter -> (ImportResultId: '54fca6b747bece7a65fed9d70f2e9ebe') in 0.0105117 seconds
+[Worker0] Imported GUID: a3e4c944d25f5d941b3eb419402b1673 - Path: Assets/Script/Inventory/InventoryUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b8ed4da2e623c78874513be7f3155f64') in 0.0140759 seconds
+ExitCode: 0 Duration: 1s1ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 15.3153ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 119.1206ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 787.9222ms
+ExitCode: 0 Duration: 2s144ms
+Finished compiling graph: 973 nodes, 18883 flattened edges (15701 ToBuild, 150 ToUse), maximum node priority 1062
+[535/969    0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[759/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[760/969    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[962/969    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[963/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[964/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[965/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[966/969    1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[967/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[968/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.11 seconds), 10 items updated, 969 evaluated
+Reloading assemblies after finishing script compilation.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 207703032
+Total cache size after purge 207703032, took 00:00:00.3311741
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.24 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.753 seconds
+Domain Reload Profiling: 4091ms
+	BeginReloadAssembly (878ms)
+		DisableScriptedObjects (143ms)
+		CreateAndSetChildDomain (453ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (373ms)
+		LoadAssemblies (124ms)
+		AnalyzeDomain (208ms)
+			TypeCache.Refresh (9ms)
+			BuildScriptInfoCaches (189ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2754ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (199ms)
+			ProcessInitializeOnLoadAttributes (482ms)
+			ProcessInitializeOnLoadMethodAttributes (132ms)
+			AfterProcessingInitializeOnLoad (6ms)
+		AwakeInstancesAfterBackupRestoration (1308ms)
+
+Asset Pipeline Refresh (id=fbcb3107e780dff499bd749208f0f30c): Total: 4.467 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2894 ms
+		Asset DB Callback time: managed=96 ms, native=62 ms
+		Scripting: domain reloads=1, domain reload time=1410 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1426, non-scripts=2525
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.776ms
+	ApplyChangesToAssetFolders: 0.372ms
+	Collect global state as custom dependencies: 1.993ms
+	ProcessAssetsWithTransientArtifactChanges: 5.843ms
+	CategorizeAssets: 50.954ms
+	CompileScripts: 2.349ms
+	ImportOutOfDateAssets: 2799.437ms (2767.768ms without children)
+		CollectScriptTypesHashes: 1.232ms
+		ReloadNativeAssets: 1.667ms
+		UnloadImportedAssets: 0.224ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.685ms
+		ImportSchedulerStart: 29.060ms
+	PostProcessAllAssets: 97.901ms
+		XRBuildSystem.XRAssetImported 0.488ms
+		MonoPostProcessAllAssets: 96.981ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 30.335ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.570ms
+			SyncVS.PostprocessSyncProject 8.004ms
+			AssetChangedListener.OnPostprocessAllAssets 5.927ms
+			AssetPostprocessor.OnPostprocessAllAssets 5.721ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 5.226ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.640ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.513ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.116ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.765ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.316ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.859ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.667ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.649ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.574ms
+			AssetEvents.OnPostprocessAllAssets 0.497ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.491ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.484ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.449ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.446ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.432ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.408ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.398ms
+			CinemachineSettings.OnPostprocessAllAssets 0.386ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.307ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.276ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.273ms
+			PostProcessor.OnPostprocessAllAssets 0.267ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.267ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.232ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.219ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.185ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.163ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.115ms
+	PostAssetChangesProfiler: 61.094ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.159ms
+	PersistCurrentRevisions: 0.116ms
+	GenerateScriptTypeHashes: 3.502ms
+	GenerateScriptTypeSerializationHashes: 6.069ms
+	Untracked: 1440.158ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker1] Imported GUID: a3e4c944d25f5d941b3eb419402b1673 - Path: Assets/Script/Inventory/InventoryUI.cs - Importer: PreviewImporter -> (ImportResultId: 'abdaf51c3177f780b93f25b46fce5818') in 0.0140798 seconds
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21057 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+Curl error 28: Failed to connect to cdp.cloud.unity3d.com port 443 after 21040 ms: Could not connect to server
+Curl error 42: Callback aborted
+Curl error 42: Callback aborted
+[main 2026-06-28T08:07:42.031Z] Extension host with pid 30280 exited with code: 0, signal: unknown.
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/Ping'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/Ping - 200 - application/grpc 0.3003ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/LEE KAH HIN/Unity Projects/Trading Card Game/3D Horror Multiplayer Game
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Current configuration matches the requested one, skipping
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/ConfigurePostProcessors'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/ConfigurePostProcessors - 200 - application/grpc 0.8484ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 12.1232ms
+info: Microsoft.AspNetCore.Hosting.Diagnostics[1]
+      Request starting HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - application/grpc -
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[0]
+      Executing endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running Unity.Jobs.CodeGen.JobsILPostProcessor
+info: Unity.ILPP.Runner.PostProcessingPipeline[0]
+      running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+info: Microsoft.AspNetCore.Routing.EndpointMiddleware[1]
+      Executed endpoint 'gRPC - /UnityILPP.PostProcessing/PostProcessAssembly'
+info: Microsoft.AspNetCore.Hosting.Diagnostics[2]
+      Request finished HTTP/2 POST http://ilpp/UnityILPP.PostProcessing/PostProcessAssembly - 200 - application/grpc 19.1787ms
+ExitCode: 0 Duration: 2s174ms
+[759/969    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[961/969    1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[962/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 142 defines and 342 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[963/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[964/969    0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+[965/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[966/969    0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 140 defines and 364 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running zzzUnity.Burst.CodeGen.BurstILPostProcessor
+[967/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[968/969    0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (2.15 seconds), 9 items updated, 969 evaluated
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Total cache size 207703032
+Total cache size after purge 207703032, took 00:00:00.2970878
+Assembly reference Packages/com.unity.cinemachine/Editor/Samples/ExposeHDRPInternals/HDRP-Editor-ref.asmref has no target assembly definition
+Refreshing native plugins compatible for Editor in 2.00 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  2.319 seconds
+Domain Reload Profiling: 3484ms
+	BeginReloadAssembly (776ms)
+		DisableScriptedObjects (131ms)
+		CreateAndSetChildDomain (384ms)
+	RebuildCommonClasses (7ms)
+	RebuildNativeTypeToScriptingClass (12ms)
+	initialDomainReloadingComplete (48ms)
+	LoadAllAssembliesAndSetupDomain (320ms)
+		LoadAssemblies (113ms)
+		AnalyzeDomain (187ms)
+			TypeCache.Refresh (9ms)
+			BuildScriptInfoCaches (168ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (2320ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (159ms)
+			ProcessInitializeOnLoadAttributes (404ms)
+			ProcessInitializeOnLoadMethodAttributes (118ms)
+			AfterProcessingInitializeOnLoad (4ms)
+		AwakeInstancesAfterBackupRestoration (1163ms)
+
+Asset Pipeline Refresh (id=5d19d2b761493ec4e8fa9cf057ec3e84): Total: 6.251 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2457 ms
+		Asset DB Callback time: managed=66 ms, native=62 ms
+		Scripting: domain reloads=1, domain reload time=1220 ms, compile time=2444 ms, other=0 ms
+		Project Asset Count: scripts=1426, non-scripts=2525
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.956ms
+	ApplyChangesToAssetFolders: 0.409ms
+	Scan: 9.810ms
+	Collect global state as custom dependencies: 1.699ms
+	OnSourceAssetsModified: 0.726ms
+	ProcessAssetsWithTransientArtifactChanges: 4.903ms
+	CategorizeAssets: 46.215ms
+	CompileScripts: 2444.134ms
+	ImportOutOfDateAssets: 2362.820ms (2331.553ms without children)
+		CollectScriptTypesHashes: 1.530ms
+		ReloadNativeAssets: 1.164ms
+		UnloadImportedAssets: 0.090ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.478ms
+		ImportSchedulerStart: 29.508ms
+	PostProcessAllAssets: 67.167ms
+		XRBuildSystem.XRAssetImported 0.469ms
+		PostProcessCallbackCreateDeferredMaterials 0.112ms
+		MonoPostProcessAllAssets: 66.042ms
+			SyncVS.PostprocessSyncProject 16.127ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 9.483ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.230ms
+			AssetChangedListener.OnPostprocessAllAssets 4.395ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 4.011ms
+			AssetPostprocessor.OnPostprocessAllAssets 3.078ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.049ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.598ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.545ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.042ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.804ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.630ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.443ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.427ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.384ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.371ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.367ms
+			SampleDependencyImporterPostProcessor.OnPostprocessAllAssets 0.317ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.300ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.282ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.279ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.253ms
+			CinemachineSettings.OnPostprocessAllAssets 0.241ms
+			AssetEvents.OnPostprocessAllAssets 0.209ms
+			DomainReloadProcessor.OnPostprocessAllAssets 0.191ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.188ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.186ms
+			PostProcessor.OnPostprocessAllAssets 0.178ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.177ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.163ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.156ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.128ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.109ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.059ms
+	PostAssetChangesProfiler: 60.549ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.256ms
+	PersistCurrentRevisions: 0.134ms
+	GenerateScriptTypeHashes: 2.854ms
+	GenerateScriptTypeSerializationHashes: 5.022ms
+	Untracked: 1246.178ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+MonoPathRemapper: Attempts to remap: 168446; Successful remaps: 38866
+[Worker0] Imported GUID: a3e4c944d25f5d941b3eb419402b1673 - Path: Assets/Script/Inventory/InventoryUI.cs - Importer: PreviewImporter -> (ImportResultId: '243c091052fa89f075a1d0da0b80f731') in 0.0108253 seconds
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout C:\Users\LEE KAH HIN\Unity Projects\Trading Card Game\3D Horror Multiplayer Game\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/LEE KAH HIN/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-LEE KAH HIN-6000.5.0-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-LEE KAH HIN-6000.5.0 channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 000000000000483C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005B9C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 000000000000483C, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000005B9C, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 4744
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1782634073998,"processId":29348,"allocatedMemory":54174042,"memoryLabels":[{"Default":252987},{"Permanent":15516},{"NewDelete":79333},{"Thread":4208288},{"Manager":819752},{"VertexData":8},{"Geometry":816},{"Texture":24},{"Shader":867481},{"Material":24},{"GfxDevice":79544},{"GfxThread":9216},{"Animation":36632},{"Audio":1256},{"FreeType":8},{"FontEngine":736},{"Physics":2146},{"Physics2D":16},{"Serialization":429256},{"Input":45280},{"JobScheduler":256},{"TextLib":16854},{"Mono":48},{"MonoCode":128},{"ScriptingNativeRuntime":1957684},{"BaseObject":1910989},{"Resource":1208},{"Renderer":3080},{"Transform":4685},{"File":48560},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":10601},{"StaticString":3808},{"Utility":2673189},{"PoolAlloc":2360},{"AI":80},{"TypeTree":743121},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7672},{"WebRequest":244522},{"VR":47114},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":33050252},{"Camera":17},{"Secure":9329},{"SerializationCache":1576},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":728},{"Hierarchy":1176},{"UIElements":168768},{"CoreStats":13688},{"Identifiers":13536},{"Gui":803141},{"EditorUtility":318661},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4756128},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":35346},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":64},{"DrivenProperties":72},{"LocalIPC":226},{"ProfilerEditor":9746},{"CoreBusinessMetrics":2904},{"Windowing":456},{"TLS":121375},{"Licensing":1344},{"AssetReference":32},{"IPCStream":32}]}
+Internal: There are remaining Allocations on the JobTempAlloc. This is a leak, and will impact performance
+To Debug, run app with -diag-job-temp-memory-leak-validation cmd line argument. This will output the callstacks of the leaked allocations.

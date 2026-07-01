@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4422d83c8df581b4aa5747ac5d87a5a7, type: 3}
+  m_Name: IronOre
+  m_EditorClassIdentifier: Assembly-CSharp::MaterialData
+  id: 2
+  materialName: Iron Ore
+  description: a material come from cave
+  basePrice: 4
+  rarity: 1
+  pickupPrefab: {fileID: 6949996393748413662, guid: 2520ec7fed9a62f4d820e701455011d3, type: 3}
+  inventoryItemUIPrefab: {fileID: 4631272021725317765, guid: 5967a5c84ff503c46b0ab9390b269a72, type: 3}
+  color: {r: 0.4188679, g: 0.4188679, b: 0.4188679, a: 1}
+  materialImage: {fileID: 0}
+  inventoryIcon: {fileID: 0}
